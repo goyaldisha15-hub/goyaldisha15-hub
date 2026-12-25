@@ -101,13 +101,15 @@ Learning APIs, databases and backend technologies.
 
 ---
 
-## 📈 Contribution Activity
+## 📈 GitHub Contribution Activity
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=goyaldisha15-hub&theme=github-compact&hide_border=true&area=true" width="100%" alt="Disha's GitHub Activity Graph"/>
-
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=goyaldisha15-hub&theme=tokyonight"
+    width="100%"
+    alt="GitHub Contribution Activity">
 </div>
+
 
 ---
 
