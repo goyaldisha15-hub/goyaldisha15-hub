@@ -200,11 +200,11 @@ Machine learning practice and academic implementations using Python libraries.
 
 <div align="center">
 
-<img width="85%" src="https://github-readme-stats.vercel.app/api?username=goyaldisha15-hub&show_icons=true&theme=rose_pine&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
+<img width="65%" src="https://github-readme-stats.vercel.app/api?username=goyaldisha15-hub&show_icons=true&theme=rose_pine&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
 
 <br/><br/>
 
-<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=goyaldisha15-hub&theme=rose_pine&hide_border=true" alt="GitHub Streak"/>
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=goyaldisha15-hub&theme=rose_pine&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
